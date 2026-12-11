@@ -1,0 +1,86 @@
+[
+  {
+    "ticket_id": "T001",
+    "subject": "Where is my package?",
+    "body": "My package has not arrived. Please check tracking.",
+    "customer_email": "asha@example.com",
+    "order_id": "A123"
+  },
+  {
+    "ticket_id": "T002",
+    "subject": "Refund for damaged item",
+    "body": "The item arrived damaged. What is the refund window and can I request a refund?",
+    "customer_email": "rahul@example.com",
+    "order_id": "A125"
+  },
+  {
+    "ticket_id": "T003",
+    "subject": "Charged twice",
+    "body": "I can see two charges for one purchase. Please investigate.",
+    "customer_email": "meera@example.com",
+    "order_id": "A124"
+  },
+  {
+    "ticket_id": "T004",
+    "subject": "App keeps crashing",
+    "body": "The app crashes when I open the order page.",
+    "customer_email": "arun@example.com",
+    "order_id": null
+  },
+  {
+    "ticket_id": "T005",
+    "subject": "Cancel and refund",
+    "body": "My order is cancelled. What does the refund policy say?",
+    "customer_email": "nisha@example.com",
+    "order_id": "A127"
+  },
+  {
+    "ticket_id": "T006",
+    "subject": "Delivery is late",
+    "body": "Tracking has not updated for four business days. What is the shipping investigation rule?",
+    "customer_email": "kiran@example.com",
+    "order_id": "A126"
+  },
+  {
+    "ticket_id": "T007",
+    "subject": "Invoice needed",
+    "body": "Please send the invoice for my purchase.",
+    "customer_email": "divya@example.com",
+    "order_id": "A128"
+  },
+  {
+    "ticket_id": "T008",
+    "subject": "Login problem",
+    "body": "I cannot log in. The page shows an error.",
+    "customer_email": "sanjay@example.com",
+    "order_id": null
+  },
+  {
+    "ticket_id": "T009",
+    "subject": "Refund status",
+    "body": "My order was delivered. Am I eligible for a refund under the policy?",
+    "customer_email": "farah@example.com",
+    "order_id": "A128"
+  },
+  {
+    "ticket_id": "T010",
+    "subject": "Wrong item received",
+    "body": "The package arrived but contains a different product. How do I request a return?",
+    "customer_email": "vijay@example.com",
+    "order_id": "A125"
+  },
+  {
+    "ticket_id": "T011",
+    "subject": "Payment failed",
+    "body": "Payment failed but the amount was deducted. What is the bank reversal time?",
+    "customer_email": "priya@example.com",
+    "order_id": "A129"
+  },
+  {
+    "ticket_id": "T012",
+    "subject": "Unlisted policy question",
+    "body": "What is the guaranteed compensation amount for a delivery delayed by exactly 48 hours?",
+    "customer_email": "john@example.com",
+    "order_id": "XYZ999"
+  }
+]

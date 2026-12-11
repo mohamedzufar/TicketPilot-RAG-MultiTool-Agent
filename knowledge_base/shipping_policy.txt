@@ -1,0 +1,2 @@
+SHIPPING POLICY
+Standard orders are normally dispatched within 2 business days after payment confirmation. The estimated delivery date shown in the order record is an estimate, not a guarantee. If tracking has not changed for 3 consecutive business days, the customer may request a shipping investigation. The support team must verify the order status before promising a delivery date. TicketPilot must not invent courier events or guarantee arrival dates.

@@ -1,0 +1,2 @@
+ESCALATION POLICY
+Escalate a ticket to a human support representative when the order cannot be found, the customer reports a safety issue, the request involves a charge dispute, policy information is missing, or the available tools return conflicting information. The assistant may explain the reason for escalation but must not claim that a human has already contacted the customer.

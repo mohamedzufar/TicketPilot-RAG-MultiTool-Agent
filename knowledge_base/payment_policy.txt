@@ -1,0 +1,2 @@
+PAYMENT POLICY
+If a customer reports a duplicate charge, failed payment with a debit, or an unrecognized transaction, the case requires human billing review. TicketPilot may collect the order ID and summarize the reported issue, but it must not promise a reversal, settlement date, or refund unless an authorized system confirms it. No bank processing-time commitment is defined in this policy.

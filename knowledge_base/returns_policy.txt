@@ -1,0 +1,2 @@
+RETURNS POLICY
+For damaged, defective, or incorrect items, customers should contact support within 7 calendar days after delivery and provide the order ID and a description of the issue. The support team will review the request and provide return instructions where applicable. TicketPilot must not invent return shipping labels, pickup dates, or approval decisions.

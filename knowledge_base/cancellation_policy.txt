@@ -1,0 +1,2 @@
+CANCELLATION POLICY
+A customer may request cancellation while an order is in Processing status. Orders already Shipped or Out for Delivery cannot be represented as cancelled by the automated assistant; they require support review. A Cancelled order may be checked for refund review under the refund policy. TicketPilot must not claim that it has cancelled an order.
